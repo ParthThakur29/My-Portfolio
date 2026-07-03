@@ -298,7 +298,7 @@
                             <i data-lucide="brain-circuit" class="w-6 h-6"></i>
                         </div>
                         <h3 class="text-3xl font-heading font-bold text-charcoalDark mb-4"> Computer Science & Full-Stack Development & Software Development</h3>
-                        <p class="text-gray-600 mb-6"></p>Expertise in predictive modeling and computer vision, leveraging advanced libraries and modern frameworks to develop intelligent, scalable, and impactful AI-driven solutions.</p>
+                        <p class="text-gray-600 mb-6">Expertise in predictive modeling and computer vision, leveraging advanced libraries and modern frameworks to develop intelligent, scalable, and impactful AI-driven solutions.</p>
                         <div class="grid sm:grid-cols-2 gap-4 text-charcoal font-medium">
                             <div class="flex items-center gap-2"><div class="w-2 h-2 bg-gold rounded-full"></div> React.js & TypeScript</div>
                             <div class="flex items-center gap-2"><div class="w-2 h-2 bg-gold rounded-full"></div> Node.js & Express.js</div>
@@ -367,15 +367,13 @@
                     <div class="inner-float h-48 bg-gray-50 flex items-center justify-center border-b border-gray-200">
                         <i data-lucide="help-circle" class="w-16 h-16 text-gold drop-shadow-md"></i>
                     </div>
-                    <div class="p-8 inner-float">
-                       <h3 class="text-2xl font-heading font-bold text-charcoalDark mb-3">INSPIRE HANDS FOUNDATION</h3>
-<p class="text-gray-600 text-sm mb-6">Designed and developed the front-end of an NGO platform to showcase initiatives, encourage donations, and improve community engagement.</p>
-        
-                     </div>
-                        <a href="https://inspirehf.com/" target="_blank" class="text-charcoalDark hover:text-gold text-sm font-bold tracking-widest uppercase transition-colors flex items-center gap-2 clickable-btn">View Site <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+                          <div class="p-8 inner-float">
+                              <h3 class="text-2xl font-heading font-bold text-charcoalDark mb-3">INSPIRE HANDS FOUNDATION</h3>
+                                <p class="text-gray-600 text-sm mb-6">Designed and developed the front-end of an NGO platform to showcase initiatives, encourage donations, and improve community engagement.</p>
+                                <a href="https://inspirehf.com/" target="_blank" rel="noopener noreferrer" class="text-charcoalDark hover:text-gold text-sm font-bold tracking-widest uppercase transition-colors flex items-center gap-2 clickable-btn">View Site <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
                     </div>
-                </div>
-                <!-- Proj 2 -->
+                     </div>
+                     <!-- Proj 2 -->
                 <div class="glass-card-3d overflow-hidden" data-tilt data-tilt-max="3">
                     <div class="inner-float h-48 bg-gray-50 flex items-center justify-center border-b border-gray-200">
                         <i data-lucide="shopping-bag" class="w-16 h-16 text-gold drop-shadow-md"></i>
@@ -422,7 +420,7 @@
         </section>
 
         <!-- ================= PAGE 5: ACHIEVEMENTS ================= -->
-<section id="experience" class="page-section">
+    <section id="achievements" class="page-section">
     <div class="text-center mb-12">
         <h2 class="text-4xl md:text-5xl font-heading font-bold text-charcoalDark mb-4">
             Professional <span class="text-gold">Experience</span>
@@ -618,24 +616,26 @@
 
         // Typewriter Effect
         const textElement = document.getElementById('typewriter');
-        const texts =["B.Tech AIML Student", "Full-Stack AI Engineer", "UI/UX Innovator", "Predictive Modeler"];
-        let count = 0; let index = 0; let currentText = ""; let letter = "";
+        if (textElement) {
+            const texts =["B.Tech AIML Student", "Full-Stack AI Engineer", "UI/UX Innovator", "Predictive Modeler"];
+            let count = 0; let index = 0; let currentText = ""; let letter = "";
 
-        (function type() {
-            if (count === texts.length) count = 0;
-            currentText = texts[count];
-            letter = currentText.slice(0, ++index);
-            textElement.textContent = letter;
-            if (letter.length === currentText.length) {
-                setTimeout(() => {
-                    let erase = setInterval(() => {
-                        letter = currentText.slice(0, --index);
-                        textElement.textContent = letter;
-                        if(letter.length === 0) { clearInterval(erase); count++; type(); }
-                    }, 50);
-                }, 2000);
-            } else { setTimeout(type, 100); }
-        })();
+            (function type() {
+                if (count === texts.length) count = 0;
+                currentText = texts[count];
+                letter = currentText.slice(0, ++index);
+                textElement.textContent = letter;
+                if (letter.length === currentText.length) {
+                    setTimeout(() => {
+                        let erase = setInterval(() => {
+                            letter = currentText.slice(0, --index);
+                            textElement.textContent = letter;
+                            if(letter.length === 0) { clearInterval(erase); count++; type(); }
+                        }, 50);
+                    }, 2000);
+                } else { setTimeout(type, 100); }
+            })();
+        }
     </script>
 </body>
 </html>
