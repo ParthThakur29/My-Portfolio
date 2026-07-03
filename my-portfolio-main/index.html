@@ -157,8 +157,8 @@
     <!-- BACKGROUNDS -->
     <div class="liquid-bg"></div>
     <div class="bg-stroke-text flex flex-col">
-        <span>Parth</span>
-        <span>Thakur</span>
+        <span></span>
+        <span></span>
     </div>
     <div id="tsparticles"></div>
 
@@ -168,7 +168,7 @@
             <div class="flex items-center justify-start md:justify-center h-20 overflow-x-auto scrollbar-hide gap-2 md:gap-6">
                 <!-- Nav Links with JS Routing -->
                 <button onclick="switchPage('home')" id="nav-home" class="nav-link text-gold bg-white/50 border border-gold/50 px-5 py-2 rounded-full text-sm font-bold tracking-wide transition-all whitespace-nowrap shadow-sm clickable-btn">Home</button>
-                <button onclick="switchPage('about')" id="nav-about" class="nav-link text-charcoal border border-transparent hover:text-gold px-5 py-2 rounded-full text-sm font-semibold tracking-wide transition-all whitespace-nowrap clickable-btn">About & Edu</button>
+                <button onclick="switchPage('about')" id="nav-about" class="nav-link text-charcoal border border-transparent hover:text-gold px-5 py-2 rounded-full text-sm font-semibold tracking-wide transition-all whitespace-nowrap clickable-btn">About Me</button>
                 <button onclick="switchPage('skills')" id="nav-skills" class="nav-link text-charcoal border border-transparent hover:text-gold px-5 py-2 rounded-full text-sm font-semibold tracking-wide transition-all whitespace-nowrap clickable-btn">Arsenal</button>
                 <button onclick="switchPage('projects')" id="nav-projects" class="nav-link text-charcoal border border-transparent hover:text-gold px-5 py-2 rounded-full text-sm font-semibold tracking-wide transition-all whitespace-nowrap clickable-btn">Projects</button>
                 <button onclick="switchPage('achievements')" id="nav-achievements" class="nav-link text-charcoal border border-transparent hover:text-gold px-5 py-2 rounded-full text-sm font-semibold tracking-wide transition-all whitespace-nowrap clickable-btn">Experience</button>
@@ -178,7 +178,7 @@
     </nav>
 
     <!-- MAIN CONTENT AREA -->
-    <main class="relative z-10 pt-32 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
+    <main class="relative z-10 pt-32 pb-32 md:pb-40 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
 
         <!-- ================= PAGE 1: HOME ================= -->
         <section id="home" class="page-section active flex flex-col items-center justify-center min-h-[70vh]">
@@ -188,11 +188,11 @@
                 </h1>
                 
                 <p class="mt-2 text-lg md:text-2xl text-charcoal font-semibold tracking-wide">
-                    Computer Science Undergraduate <span class="text-gold font-light px-2">|</span> Full-Stack Developer & Human Resource Enthusiast <span class="text-gold font-light px-2">|</span> AI & ML Aficionado
+                    Computer Science Undergraduate <span class="text-gold font-light px-2">|</span> Full-Stack Developer <span class="text-gold font-light px-2">|</span> Human Resource Enthusiast <span class="text-gold font-light px-2">|</span> Software Developer
                 </p>
                 
                 <div class="mt-10 flex flex-wrap justify-center gap-3 text-sm font-medium text-charcoal">
-                    <span class="px-4 py-2 border border-gold/30 rounded-lg bg-white/90 shadow-sm">Machine Learning</span>
+                    <span class="px-4 py-2 border border-gold/30 rounded-lg bg-white/90 shadow-sm">Human Resource</span>
                     <span class="px-4 py-2 border border-gold/30 rounded-lg bg-white/90 shadow-sm">UI/UX Design</span>
                     <span class="px-4 py-2 border border-gold/30 rounded-lg bg-white/90 shadow-sm">Full-Stack Development</span>
                     <span class="px-4 py-2 border border-gold/30 rounded-lg bg-white/90 shadow-sm">App Development</span>
@@ -226,8 +226,8 @@
                         Engineering Intelligence. <i data-lucide="sparkles" class="text-gold w-6 h-6"></i>
                     </h2>
                     <div class="space-y-4 text-lg text-gray-600 font-light leading-relaxed mb-8">
-                        <p>I am an aspiring <strong class="text-goldDark font-semibold">Computer Science Engineer</strong> with a strong foundation in modern software development. Equipped with hands-on experience across multiple programming languages, I specialize in bridging the gap between core software engineering and intelligent system design.</p>
-                        <p>I am passionate about leveraging <span class="text-charcoalDark font-medium">computer vision</span>, <span class="text-charcoalDark font-medium">data structures</span>, and <span class="text-charcoalDark font-medium">smart automation</span> to build impactful, real-world solutions. Constantly eager to learn and adapt, I look forward to collaborating on innovative tech initiatives and challenging engineering roles.</p>
+                        <p>I am an aspiring <strong class="text-goldDark font-semibold">Software Engineer and Full-Stack Developer</strong> pursuing Computer Science Engineering, passionate about building innovative, scalable, and user-focused digital solutions. With experience in modern web technologies, software development practices, and problem-solving, I enjoy creating applications that deliver both technical excellence and meaningful user experiences.</p>
+                        <p>Beyond coding, I am interested in <span class="text-charcoalDark font-medium">software engineering</span>, <span class="text-charcoalDark font-medium">product development</span>, and <span class="text-charcoalDark font-medium">emerging technologies</span>. As a continuous learner and technology enthusiast, I am always eager to explore new challenges, expand my skills, and contribute to impactful projects that create lasting value for organizations and communities.</p>
                     </div>
                     
                     <!-- Personal Data -->
@@ -253,8 +253,8 @@
 
             <!-- Education Cards (Standard Bullet Format) -->
             <h2 class="text-3xl font-heading font-bold text-charcoalDark mb-6 pl-2 border-l-4 border-gold">Academic Roots</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Jain Univ -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- B.Tech -->
                 <div class="glass-card-3d p-8" data-tilt data-tilt-max="2">
                     <div class="inner-float">
                         <div class="p-3 bg-gold/10 rounded-xl text-gold border border-gold/20 inline-block mb-4">
@@ -262,9 +262,10 @@
                         </div>
                         <h3 class="text-2xl font-heading font-bold text-charcoalDark mb-1">B.Tech in Computer Science</h3>
                         <p class="text-gray-600 mb-6 font-medium">Jain University, Bengaluru (2024–Present)</p>
-                        
-                     
-                <!-- HSC -->
+                    </div>
+                </div>
+
+                <!-- Diploma -->
                 <div class="glass-card-3d p-8" data-tilt data-tilt-max="2">
                     <div class="inner-float">
                         <div class="p-3 bg-gold/10 rounded-xl text-gold border border-gold/20 inline-block mb-4">
@@ -276,6 +277,23 @@
                         <ul class="space-y-3 mb-6 border-l-2 border-gold pl-4">
                             <li class="flex items-center gap-2 text-charcoal font-medium">
                                 Final Board Result: <span class="text-goldDark font-bold text-lg">8.18 CGP</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 10th Schooling -->
+                <div class="glass-card-3d p-8" data-tilt data-tilt-max="2">
+                    <div class="inner-float">
+                        <div class="p-3 bg-gold/10 rounded-xl text-gold border border-gold/20 inline-block mb-4">
+                            <i data-lucide="book-open" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-2xl font-heading font-bold text-charcoalDark mb-1">10th Schooling</h3>
+                        <p class="text-gray-600 mb-6 font-medium">AB school chikhli (2011-2021)</p>
+
+                        <ul class="space-y-3 mb-6 border-l-2 border-gold pl-4">
+                            <li class="flex items-center gap-2 text-charcoal font-medium">
+                                Final Board Result: <span class="text-goldDark font-bold text-lg">6.32 CGP</span>
                             </li>
                         </ul>
                     </div>
@@ -439,7 +457,7 @@
                         Frontend Developer & Marketing Intern
                     </h3>
                     <p class="text-goldDark text-sm font-mono mb-3">
-                        Volumia Consulting, Pune • 4 Months
+                        Volumia Consulting, Pune • 6 Months
                     </p>
                     <p class="text-gray-600 text-base">
                         Developed responsive client-facing web applications using HTML, CSS, and JavaScript while contributing to digital marketing initiatives, content strategy, and brand visibility campaigns. Collaborated closely with cross-functional teams to deliver engaging and user-friendly solutions.
@@ -477,7 +495,7 @@
                         Product Research & Operations Intern
                     </h3>
                     <p class="text-goldDark text-sm font-mono mb-3">
-                        Zuvio Intelligence Pvt. Ltd., Bengaluru • 2026 - Present
+                        Zuvio Intelligence Pvt. Ltd., Bengaluru • 4 Months
                     </p>
                     <p class="text-gray-600 text-base">
                         Contributed to product testing, research, documentation, analysis, and validation activities for TribeMe while supporting product improvements and operational workflows in an AI and data-driven startup environment.
@@ -490,45 +508,66 @@
 </section>
 
         <!-- ================= PAGE 6: CONTACT ================= -->
-        <section id="contact" class="page-section">
-            <div class="max-w-4xl mx-auto">
-                <div class="glass-card-3d rounded-[2.5rem] p-10 md:p-16 text-center" data-tilt data-tilt-max="1">
-                    <div class="inner-float">
-                        <h2 class="text-4xl font-heading font-bold text-charcoalDark mb-4">Initiate <span class="text-gold">Contact</span></h2>
-                        <p class="text-gray-600 mb-10 max-w-lg mx-auto font-medium">Seeking opportunities in Machine Learning and Full-Stack Engineering. Let's build something exceptional together.</p>
+    
+    <section id="contact" class="page-section py-20">
+    <div class="max-w-5xl mx-auto px-6">
+        <div class="glass-card-3d rounded-[2rem] p-12 text-center border border-gold/20">
 
-                        <!-- FORM (mdalbzlw) -->
-                        <form id="contact-form" action="https://formspree.io/f/mdalbzlw" method="POST" class="space-y-5 text-left max-w-md mx-auto relative z-50">
-                            <input class="w-full bg-gray-50 text-charcoal border border-gray-200 rounded-xl py-4 px-5 focus:outline-none focus:border-gold" id="name" name="name" type="text" placeholder="Your Name" required>
-                            <input class="w-full bg-gray-50 text-charcoal border border-gray-200 rounded-xl py-4 px-5 focus:outline-none focus:border-gold" id="email" name="email" type="email" placeholder="your@email.com" required>
-                            <textarea class="w-full bg-gray-50 text-charcoal border border-gray-200 rounded-xl py-4 px-5 h-32 focus:outline-none focus:border-gold resize-none" id="message" name="message" placeholder="How can we collaborate?" required></textarea>
-                            <button type="submit" class="w-full bg-charcoalDark text-white font-heading font-bold uppercase tracking-widest py-4 px-6 rounded-xl hover:bg-gold transition-all shadow-lg flex items-center justify-center gap-2 clickable-btn">
-                                Transmit Message <i data-lucide="send" class="w-4 h-4"></i>
-                            </button>
-                        </form>
+            <!-- Heading -->
+            <h2 class="text-5xl font-heading font-bold mb-4">
+                Get In <span class="text-gold">Touch</span>
+            </h2>
 
-                        <!-- Socials -->
-                        <div class="flex flex-col sm:flex-row justify-center gap-4 mt-12">
-                            <a href="parththakur2910@gmail.com" class="clickable-btn px-6 py-3 bg-white border border-gray-200 rounded-xl flex items-center justify-center gap-2 text-gold hover:bg-gold hover:text-white transition-all shadow-sm font-bold w-full sm:w-auto">
-                                <i data-lucide="mail" class="w-5 h-5"></i> Email
-                            </a>
-                            <a href="https://www.linkedin.com/in/parth-thakur-aa2a4439a?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="clickable-btn px-6 py-3 bg-white border border-gray-200 rounded-xl flex items-center justify-center gap-2 text-gold hover:bg-gold hover:text-white transition-all shadow-sm font-bold w-full sm:w-auto">
-                                <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn
-                            </a>
-                            <a href="https://github.com/ParthThakur29" target="_blank" rel="noopener noreferrer" class="clickable-btn px-6 py-3 bg-white border border-gray-200 rounded-xl flex items-center justify-center gap-2 text-charcoalDark hover:bg-charcoalDark hover:text-white transition-all shadow-sm font-bold w-full sm:w-auto">
-                                <i data-lucide="github" class="w-5 h-5"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
+            <p class="text-gray-600 text-lg mb-12 max-w-2xl mx-auto">
+                Open for internships, collaborations and exciting opportunities.
+                Feel free to reach out anytime.
+            </p>
+
+            <!-- Contact Cards -->
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Email -->
+                <a href="mailto:parththakur2910@gmail.com"
+                   class="contact-card p-8 rounded-3xl hover:scale-105 transition-all duration-300 flex flex-col items-center">
+                    <i data-lucide="mail" class="w-12 h-12 mb-5 text-gold"></i>
+                    <h3 class="text-2xl font-semibold mb-2">Email</h3>
+                    <p class="text-gray-600 break-all">
+                        parththakur2910@gmail.com
+                    </p>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/parth-thakur-aa2a4439a"
+                   target="_blank"
+                   class="contact-card p-8 rounded-3xl hover:scale-105 transition-all duration-300 flex flex-col items-center">
+                    <i data-lucide="contact" class="w-12 h-12 mb-5 text-gold"></i>
+                    <h3 class="text-2xl font-semibold mb-2">LinkedIn</h3>
+                    <p class="text-gray-600">
+                        Connect with me
+                    </p>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/ParthThakur29"
+                   target="_blank"
+                   class="contact-card p-8 rounded-3xl hover:scale-105 transition-all duration-300 flex flex-col items-center">
+                    <i data-lucide="user" class="w-12 h-12 mb-5 text-gold"></i>
+                    <h3 class="text-2xl font-semibold mb-2">GitHub</h3>
+                    <p class="text-gray-600">
+                        View my projects
+                    </p>
+                </a>
+
             </div>
-        </section>
+        </div>
+    </div>
+</section>
 
-    </main>
+
 
     <!-- Footer -->
-    <footer class="relative w-full z-10 py-6 text-center text-gray-400 text-xs bg-white/80 backdrop-blur-md border-t border-gray-200 mt-auto">
-        <p>&copy; 2026 Solanki Om Narendra. Engineered for Excellence.</p>
+    <footer class="fixed bottom-0 left-0 right-0 w-full z-10 py-6 text-center text-gray-400 text-xs bg-white/80 backdrop-blur-md border-t border-gray-200">
+        <p>&copy; Parth Thakur. Engineered for Excellence.</p>
     </footer>
 
     <!-- SCRIPTS -->
@@ -572,13 +611,15 @@
 
         // Formspree AJAX
         const form = document.getElementById("contact-form");
-        form.addEventListener("submit", async function(event) {
-            event.preventDefault();
-            const formData = new FormData(form);
-            const response = await fetch(form.action, { method: form.method, body: formData, headers: { 'Accept': 'application/json' } });
-            if (response.ok) { alert("Transmission Successful! I will get back to you shortly."); form.reset(); } 
-            else { alert("Oops! Network error. Please try again."); }
-        });
+        if (form) {
+            form.addEventListener("submit", async function(event) {
+                event.preventDefault();
+                const formData = new FormData(form);
+                const response = await fetch(form.action, { method: form.method, body: formData, headers: { 'Accept': 'application/json' } });
+                if (response.ok) { alert("Transmission Successful! I will get back to you shortly."); form.reset(); } 
+                else { alert("Oops! Network error. Please try again."); }
+            });
+        }
 
         // Custom Cursor & Halo
         const cursorDot = document.querySelector('.cursor-dot');
@@ -586,8 +627,13 @@
         
         window.addEventListener('mousemove', (e) => {
             const x = e.clientX; const y = e.clientY;
-            cursorDot.style.left = `${x}px`; cursorDot.style.top = `${y}px`;
-            cursorHalo.animate({ left: `${x}px`, top: `${y}px` }, { duration: 800, fill: "forwards", easing: "ease-out" });
+            if (cursorDot) {
+                cursorDot.style.left = `${x}px`;
+                cursorDot.style.top = `${y}px`;
+            }
+            if (cursorHalo) {
+                cursorHalo.animate({ left: `${x}px`, top: `${y}px` }, { duration: 800, fill: "forwards", easing: "ease-out" });
+            }
         });
 
         // Initial 3D Tilt load
